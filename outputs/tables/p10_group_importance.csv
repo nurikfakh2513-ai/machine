@@ -1,0 +1,9 @@
+group,features,auc_drop_mean,auc_drop_sd
+current_refurb,1,0.20892,0.0114
+attitudes,10,0.01871,0.00505
+behaviour,14,0.01551,0.00307
+demographics,11,0.01535,0.00379
+motivations,9,0.00619,0.00221
+barriers,12,0.00312,0.00364
+knowledge,5,0.00055,0.00163
+social_influence,5,0.00036,0.00101

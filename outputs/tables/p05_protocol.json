@@ -1,0 +1,26 @@
+{
+  "primary_metric": "macro-F1",
+  "secondary_metrics": [
+    "balanced accuracy",
+    "ROC-AUC",
+    "average precision",
+    "accuracy",
+    "precision",
+    "recall",
+    "specificity",
+    "F1 (class 1)"
+  ],
+  "cross_validation": "5 folds inside the development set, stratified by country x target, random_state 42",
+  "model_selection_rule": "highest mean CV macro-F1; prefer a simpler model within one standard error of the best",
+  "complexity_order": [
+    "Logistic Regression",
+    "Decision Tree",
+    "KNN",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "class_imbalance": "class weights searched as hyperparameters; threshold tuned on out-of-fold development predictions; no SMOTE (ordinal and nominal survey answers)",
+  "threshold_rule": "value in 0.20-0.80 that maximises out-of-fold macro-F1 on the development set",
+  "test_set_use": "once, in Phase 08, after all choices are frozen",
+  "experiment_C": "leave-one-country-out on all 4,216 respondents with frozen hyperparameters and thresholds; country feature removed; preprocessing fitted on the training countries; results not used to change the primary model"
+}

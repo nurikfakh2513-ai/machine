@@ -1,0 +1,5 @@
+level,respondents,actual_share_class_1,predicted_share_class_1,error_rate,false_positives,false_negatives
+1 never,97,0.2062,0.0103,0.1959,0,19
+2 rarely,170,0.6235,0.3,0.4765,13,68
+3 sometimes,405,0.8617,0.9753,0.1531,54,8
+4 always,172,0.8953,0.9535,0.1163,15,5

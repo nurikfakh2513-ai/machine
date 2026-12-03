@@ -1,0 +1,68 @@
+feature,group,type,source,transformation,question
+country,demographics,nominal,country,code -> country name,Country
+age,demographics,numeric,1.birthday,2024 - birth year,1. What is your birth year (YYYY)?
+female,demographics,binary,2.gender,"0 = male, 1 = female",2. What is your gender?
+education,demographics,ordinal,3.2educ.ger.same / 4.educ.it / 5.educ.ind / 6.educ.saf,"own-country version, levels 1-5",3. What is the highest level of education you have achieved (Germany)?
+income_rel,demographics,numeric,21.income.ger / 22.income.it / 23.income.ind / 24.income.saf,(band - 1) / (bands - 1),21. What is your household income after tax (total income of all household members) per year? (Germany)
+occupation,demographics,nominal,7.occupation,code -> label,7. What is your current (primary) occupation type?
+residence,demographics,nominal,16.residence,code -> label,16. In what type of residence do you currently live in?
+living_space,demographics,ordinal,17.space,renamed (size band 1-6),"17. What is the total usable space in square meters (sq. m) of your living residence, be it a house, an apartment, or another type of dwelling?"
+household_size,demographics,numeric,18.number_people,renamed,18. How many people (including you) are living permanently in your household?
+kids_0_12,demographics,numeric,19.kids,blank (lives alone) -> 0,19. How many of them are 0-12 years old?
+teens_13_17,demographics,numeric,20.teens,blank (lives alone) -> 0,20. How many of them are 13-17 years old?
+26.1present_repair,behaviour,ordinal,26.1present_repair,none: original item,26. How much do you engage with the following sustainable consumption practices within the circular economy? - I repair/maintain my belongings or have them repa
+26.2present_reuse,behaviour,ordinal,26.2present_reuse,none: original item,26. How much do you engage with the following sustainable consumption practices within the circular economy? - I reuse items by extending their lifespan or purc
+26.3present_recycle,behaviour,ordinal,26.3present_recycle,none: original item,26. How much do you engage with the following sustainable consumption practices within the circular economy? - I recycle the products after using them.
+26.5present_share,behaviour,ordinal,26.5present_share,none: original item,26. How much do you engage with the following sustainable consumption practices within the circular economy? - I prefer sharing over ownership of products.
+38.present_rep_fur,behaviour,ordinal,38.present_rep_fur,none: original item,38. To which degree do you currently repair your old furniture yourself or have others repair them for you instead of discarding them if they break and could be
+39.present_rep_elec,behaviour,ordinal,39.present_rep_elec,none: original item,"39. To which degree do you currently repair your old electrical/electronic products yourself or have others repair them for you, instead of discarding them if t"
+32.elec_new,behaviour,numeric,32.elec_new,none: original item,32. What percentage of all the electronic/electrical products currently in your household were purchased new by you or a member of your household?
+33.furn_new,behaviour,numeric,33.furn_new,none: original item,33. What percentage of all the furniture products currently in your household were purchased new by you or a member of your household?
+34.elec_unused,behaviour,numeric,34.elec_unused,none: original item,34. What percentage of the electronic/electrical products in your house has not been used for the last year or is currently stored in the storeroom?
+35.furn_unused,behaviour,numeric,35.furn_unused,> 100 -> missing,35. What percentage of the furniture in your house has not been used for the last year or is currently stored in the storeroom?
+repair_habit_elec,behaviour,ordinal,57.beh_dam_elec,7 answers -> 0/1/2,57. What would you do if your electronic or electrical product was damaged or not working?
+repair_habit_furn,behaviour,ordinal,58.beh_dam_furn,7 answers -> 0/1/2,58. What would you do if your furniture product item was damaged?
+furniture_items,behaviour,numeric,30.1-30.8 furniture bands,band midpoints summed,30. How many of the furniture products listed below are in your household? - Single seater sofa
+electronics_items,behaviour,numeric,31.1-31.7 electronics bands,band counts summed,31. How many of the electrical/electronic products listed below are in your household? - Air conditioners
+ce_familiarity,knowledge,ordinal,25.familiar,reversed: 6 - code,25. How familiar are you with the concept of a circular economy?
+know_repair_elec,knowledge,ordinal,49.fam_rep_elec,reversed: 6 - code,49. How familiar are you with organizations or platforms that facilitate the repair of used electrical/electronic products?
+know_repair_furn,knowledge,ordinal,50.fam_rep_furn,reversed: 6 - code,50. How familiar are you with organizations or platforms that facilitate the repair of used furniture products?
+know_recycle_elec,knowledge,ordinal,51.fam_rec_elec,reversed: 6 - code,51. How familiar are you with the recycling procedures for electronic products in your neighbourhood?
+know_recycle_furn,knowledge,ordinal,52.fam_rec_furn,reversed: 6 - code,52. How familiar are you with the recycling procedures for furniture products in your neighbourhood?
+28.implement,attitudes,ordinal,28.implement,none: original item,"28. If you compare the above mentioned circular economy behaviours, how important do you feel it is to implement them in comparison to other pro-environmental p"
+29.priority,attitudes,ordinal,29.priority,none: original item,"29. To what extent do you agree with the statement: ""When making any purchases, I prioritize societal and environmental sustainability over price and quality""?"
+36.1feel_repair,attitudes,ordinal,36.1feel_repair,none: original item,36. How much do you agree with the following statements about circular actions? - Repairing broken electronic/electrical or furniture products makes me feel env
+36.2feel_refuse,attitudes,ordinal,36.2feel_refuse,none: original item,36. How much do you agree with the following statements about circular actions? - Buying fewer new electronic or less furniture products makes me feel environme
+36.3feel_recycle,attitudes,ordinal,36.3feel_recycle,none: original item,36. How much do you agree with the following statements about circular actions? - Delivering broken electronics or furniture to the proper recycling facilities 
+37.1choice_buy_sr,attitudes,ordinal,37.1choice_buy_sr,none: original item,"37. How much do you agree with the statement that ""when buying electronic/electrical or furniture products I choose…"". - … products that have been produced in a"
+37.2choice_buy_rep,attitudes,ordinal,37.2choice_buy_rep,none: original item,"37. How much do you agree with the statement that ""when buying electronic/electrical or furniture products I choose…"". - … products that are easier to repair or"
+37.3choice_buy_ur,attitudes,ordinal,37.3choice_buy_ur,none: original item,"37. How much do you agree with the statement that ""when buying electronic/electrical or furniture products I choose…"". - … products that minimize the use of new"
+years_ext_furn_log,attitudes,numeric,46.ad_years_furn,> 100 -> missing; log(1 + x),"46. How many additional years on average do you believe the lifespan of the furniture products (bed, sofa, chair or table) in your household can be extended thr"
+years_ext_elec_log,attitudes,numeric,47.ad_years_elec,log(1 + x),"47. How many additional years on average do you believe the lifespan of the electrical/electronic products (air conditioner, laundry machine, dishwasher, refrig"
+62.1barr_know,barriers,ordinal,62.1barr_know,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I do not know enough about circular econo
+62.2barr_cost,barriers,ordinal,62.2barr_cost,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I do not buy circular economy products be
+62.3barr_rew,barriers,ordinal,62.3barr_rew,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - There are no incentives or rewards for ci
+62.4barr_avail,barriers,ordinal,62.4barr_avail,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - There is a limited availability of circul
+62.5barr_qualnew,barriers,ordinal,62.5barr_qualnew,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I lack trust in the quality of circular p
+62.6barr_qualrep,barriers,ordinal,62.6barr_qualrep,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I lack trust in the quality of repair ser
+62.7barr_sust,barriers,ordinal,62.7barr_sust,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I doubt that buying circular economy prod
+62.8barr_val,barriers,ordinal,62.8barr_val,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I believe that lower value is associated 
+62.9barr_pres,barriers,ordinal,62.9barr_pres,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I believe societal pressure to own the la
+62.10barr_easy,barriers,ordinal,62.10barr_easy,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I think it is easier to buy new products 
+62.11barr_contr,barriers,ordinal,62.11barr_contr,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I do not know how i can contribute in cir
+62.12barr_job,barriers,ordinal,62.12barr_job,none: original item,62. What do you perceive as the most significant barriers to adopting circular economy practices in your daily life? - I am concerned that circular economy prac
+61.1infl_fam,social_influence,ordinal,61.1infl_fam,none: original item,"61. To what extent do recommendations from groups listed below influence your decisions to purchase circular economy products? - Family, friends and neighbours"
+61.2infl_peers,social_influence,ordinal,61.2infl_peers,none: original item,61. To what extent do recommendations from groups listed below influence your decisions to purchase circular economy products? - Peers
+61.3infl_int,social_influence,ordinal,61.3infl_int,none: original item,61. To what extent do recommendations from groups listed below influence your decisions to purchase circular economy products? - Educational institutes
+61.4infl_med,social_influence,ordinal,61.4infl_med,none: original item,61. To what extent do recommendations from groups listed below influence your decisions to purchase circular economy products? - Social media
+61.5infl_org,social_influence,ordinal,61.5infl_org,none: original item,61. To what extent do recommendations from groups listed below influence your decisions to purchase circular economy products? - Environmental organization work
+63.1mot_guar,motivations,ordinal,63.1mot_guar,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - I would be more inclined towards circular ec
+63.2mot_instr,motivations,ordinal,63.2mot_instr,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - I would be more interested in circular produ
+63.3mot_acc,motivations,ordinal,63.3mot_acc,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - If I had better access to shared repairing t
+63.4mot_img,motivations,ordinal,63.4mot_img,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - A change in the image of repaired/upcycled i
+63.5mot_resp,motivations,ordinal,63.5mot_resp,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - I feel a personal responsibility to engage i
+63.6mot_values,motivations,ordinal,63.6mot_values,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - I purchase circular economy products due to 
+63.7mot_att,motivations,ordinal,63.7mot_att,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - People's positive attitude towards circular 
+63.8mot_part,motivations,ordinal,63.8mot_part,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - Engaging in the circular economy gives me a 
+63.9mot_econ,motivations,ordinal,63.9mot_econ,none: original item,63. What do you perceive as the important motivations for adopting circular economy practices in your daily life? - Repairing proves to be a more economical cho
+26.4present_refurb,current_refurb,ordinal,26.4present_refurb,none: original item,26. How much do you engage with the following sustainable consumption practices within the circular economy? - I purchase refurbished products.

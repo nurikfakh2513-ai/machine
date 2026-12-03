@@ -1,0 +1,6 @@
+model,threshold,oof_macro_f1_at_0.5,oof_macro_f1_at_threshold,oof_balanced_accuracy,oof_recall_class_1,oof_specificity,oof_roc_auc
+Logistic Regression,0.42,0.7064,0.7195,0.7265,0.8363,0.6167,0.8068
+KNN,0.61,0.6179,0.6482,0.645,0.8359,0.4541,0.7073
+Decision Tree,0.58,0.684,0.6994,0.692,0.873,0.511,0.7765
+Random Forest,0.48,0.7292,0.7323,0.7429,0.8343,0.6516,0.8292
+XGBoost,0.48,0.7311,0.7335,0.7275,0.8813,0.5738,0.8287

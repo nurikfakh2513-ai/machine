@@ -1,0 +1,24 @@
+[project]
+name = "mlda-cw1-refurbishment-intention"
+version = "0.1.0"
+description = "MLDA CW1: predicting consumers' intention to increase refurbished-product use (CircoMod survey, Zenodo DOI 10.5281/zenodo.18163306)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "streamlit>=1.67.0",
+    "xgboost>=3.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+]

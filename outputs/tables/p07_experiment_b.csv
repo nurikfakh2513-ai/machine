@@ -1,0 +1,31 @@
+design,feature set,model,features,cv_macro_f1,cv_macro_f1_sd,cv_roc_auc,cv_roc_auc_sd
+ladder,1 demographics,Logistic Regression,11,0.551,0.0107,0.6119,0.0276
+ladder,1 demographics,Random Forest,11,0.5727,0.0207,0.6323,0.0352
+ladder,2 + current behaviour,Logistic Regression,25,0.63,0.0171,0.7147,0.0246
+ladder,2 + current behaviour,Random Forest,25,0.6571,0.0172,0.7376,0.0102
+ladder,3 + knowledge & attitudes,Logistic Regression,40,0.6378,0.0194,0.7346,0.0269
+ladder,3 + knowledge & attitudes,Random Forest,40,0.6648,0.0189,0.7544,0.017
+ladder,4 + barriers,Logistic Regression,52,0.6316,0.0197,0.7384,0.0269
+ladder,4 + barriers,Random Forest,52,0.6677,0.0198,0.7605,0.0209
+ladder,5 + social influence,Logistic Regression,57,0.6404,0.0183,0.74,0.0285
+ladder,5 + social influence,Random Forest,57,0.6689,0.0185,0.7607,0.0185
+ladder,6 + motivations,Logistic Regression,66,0.6441,0.0108,0.7417,0.0262
+ladder,6 + motivations,Random Forest,66,0.6693,0.0203,0.7602,0.0163
+ladder,7 + current refurbished purchasing (full),Logistic Regression,67,0.7062,0.0083,0.8077,0.0158
+ladder,7 + current refurbished purchasing (full),Random Forest,67,0.7293,0.015,0.8305,0.0164
+single block,demographics + behaviour,Logistic Regression,25,0.63,0.0171,0.7147,0.0246
+single block,demographics + behaviour,Random Forest,25,0.6571,0.0172,0.7376,0.0102
+single block,demographics + knowledge,Logistic Regression,16,0.5833,0.0154,0.6577,0.0237
+single block,demographics + knowledge,Random Forest,16,0.621,0.01,0.6883,0.0203
+single block,demographics + attitudes,Logistic Regression,21,0.623,0.0111,0.706,0.022
+single block,demographics + attitudes,Random Forest,21,0.6436,0.0244,0.7275,0.0258
+single block,demographics + barriers,Logistic Regression,23,0.5609,0.0253,0.6392,0.0334
+single block,demographics + barriers,Random Forest,23,0.6135,0.0267,0.6965,0.0266
+single block,demographics + social_influence,Logistic Regression,16,0.5903,0.0102,0.6576,0.0262
+single block,demographics + social_influence,Random Forest,16,0.5994,0.022,0.6611,0.0244
+single block,demographics + motivations,Logistic Regression,20,0.6151,0.0124,0.6915,0.0195
+single block,demographics + motivations,Random Forest,20,0.6477,0.0111,0.7184,0.0171
+single block,demographics + current_refurb,Logistic Regression,12,0.6969,0.0115,0.7896,0.0132
+single block,demographics + current_refurb,Random Forest,12,0.7135,0.0072,0.813,0.0149
+single block,current refurbished purchasing only,Logistic Regression,1,0.699,0.0094,0.7536,0.012
+single block,current refurbished purchasing only,Random Forest,1,0.699,0.0094,0.7536,0.012

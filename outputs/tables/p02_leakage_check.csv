@@ -1,0 +1,14 @@
+variable,decision,cramers_v_with_target
+26.4present_refurb,use,0.4739
+27.2future_reuse,exclude,0.3341
+59.3future_change_sh,exclude,0.3168
+27.5future_share,exclude,0.2939
+26.2present_reuse,use,0.2637
+27.1future_repair,exclude,0.2403
+63.6mot_values,use,0.2401
+27.3future_recycle,exclude,0.2362
+53.invest_elec,exclude,0.2014
+59.7future_change_reuse,exclude,0.1812
+62.5barr_qualnew,use,0.111
+48.1beh_defect,exclude,0.1056
+2.gender,engineer,0.0816

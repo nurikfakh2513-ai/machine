@@ -1,0 +1,12 @@
+package,version
+python,3.12.3
+pandas,3.1.1
+numpy,2.5.5
+matplotlib,3.11.2
+seaborn,0.13.2
+scipy,1.18.1
+scikit-learn,1.9.1
+xgboost,3.4.1
+streamlit,1.67.0
+joblib,1.6.0
+openpyxl,3.1.5

@@ -1,0 +1,11 @@
+,logistic regression (|coefficient|),"Random Forest (permutation, test)","Random Forest (impurity, training)"
+1,26.4present_refurb,26.4present_refurb,26.4present_refurb
+2,occupation_student_trainee,28.implement,28.implement
+3,country_Germany,age,26.5present_share
+4,28.implement,education,age
+5,female,teens_13_17,furniture_items
+6,26.5present_share,34.elec_unused,35.furn_unused
+7,residence_single_storey_house,country,32.elec_new
+8,country_Italy,62.7barr_sust,electronics_items
+9,education,62.8barr_val,33.furn_new
+10,62.8barr_val,35.furn_unused,26.2present_reuse

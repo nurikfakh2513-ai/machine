@@ -1,0 +1,12 @@
+check,result
+rows,4216
+columns,127
+MD5 identical to Zenodo (3 files),True
+codebook matches columns and order,True
+undocumented codes,0
+unique ids,4216
+exact duplicate rows,0
+missing cells,59587
+columns with missing values,22
+routing rules confirmed,9 of 9
+impossible values found,7
